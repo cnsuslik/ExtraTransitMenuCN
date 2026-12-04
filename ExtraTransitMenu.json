@@ -1,0 +1,23 @@
+{
+  "Author": "Local",
+  "Name": "Extra Transit Menu",
+  "Punchline": "在跨界传送窗口左侧挂载带过滤的可交互服务器列表",
+  "Description": "在跨界传送窗口左侧挂载带过滤的可交互服务器列表，默认包含四个原大区列表预设（可隐藏），并提供用户自定义预设功能。",
+  "InternalName": "ExtraTransitMenu",
+  "AssemblyVersion": "0.2.7.0",
+  "RepoUrl": "",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "transit",
+    "world",
+    "menu",
+    "utility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "",
+  "AcceptsFeedback": false
+}
